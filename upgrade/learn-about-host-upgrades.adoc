@@ -6,7 +6,7 @@ summary: 'Upgrade notes describe new requirements and changes in support between
 ---
 = Upgrade hosts to the latest SnapCenter version
 :icons: font
-:imagesdir: ./media/
+:imagesdir: ../media/
 
 [.lead]
 SnapCenter 6.2.3 requires a newer Java, .NET, and PowerShell version on the SnapCenter Server and on every host whose plug-ins will be upgraded. Install those versions first and leave the existing versions in place. Remove older Java or .NET versions only after the SnapCenter Server and all plug-ins on that host have been upgraded successfully.

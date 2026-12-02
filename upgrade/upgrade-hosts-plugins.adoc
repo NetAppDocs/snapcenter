@@ -6,7 +6,7 @@ summary: 'Upgrade SnapCenter plug-ins from SnapCenter, or upgrade only the Java,
 ---
 = Upgrade SnapCenter plug-ins and hosts
 :icons: font
-:imagesdir: ./media/
+:imagesdir: ../media/
 
 [.lead]
 You can upgrade SnapCenter plug-ins from SnapCenter, or you can upgrade only the Java, .NET, or PowerShell components on a host without changing the plug-in version. Choose the option that fits your environment, and put the hosts in maintenance mode before you start.
