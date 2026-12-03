@@ -96,10 +96,10 @@ Not applicable
 a|
 Required software packages
 a|
-* ASP.NET Core Runtime 10.0.10 Hosting Bundle (or later)
-* PowerShell 7.6.4 (or later)
-
-Refer to the link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467[SnapCenter Software Release Notes^] for the latest qualified versions of ASP.NET Core and PowerShell for your specific SnapCenter version.
+* ASP.NET Core Runtime 
+* PowerShell
++
+Refer to <<supported-versions,Supported versions for ASP.NET Core and PowerShell>> for details.
 
 For .NET specific troubleshooting information, see https://kb.netapp.com/Advice_and_Troubleshooting/Data_Protection_and_Security/SnapCenter/SnapCenter_upgrade_or_install_fails_with_%22This_KB_is_not_related_to_the_OS%22[SnapCenter upgrade or install fails for legacy systems that do not have internet connectivity^].
 
@@ -112,6 +112,19 @@ a|
 +
 PAM (Pluggable Authentication Modules) is a system security tool which allows system administrators to set authentication policy without having to recompile programs which do authentication. 
 |===
+
+[[supported-versions]]
+== Supported versions for ASP.NET Core and PowerShell
+
+|===
+
+| *Component* | *SnapCenter 6.2.3* | *SnapCenter 6.2.2* | *SnapCenter 6.2.1P1* | *SnapCenter 6.2* 
+
+a| ASP.NET Core  a| 10.0.10 Hosting Bundle or later (10.x only) a| 10.0.7 Hosting Bundle or later a| 8.0.24 Hosting Bundle or later, below 9.0 a| 8.0.12 Hosting Bundle or later, below 9.0
+
+|===
+
+Refer to the link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467[SnapCenter Software Release Notes^] for the latest qualified versions of ASP.NET Core and PowerShell for your specific SnapCenter version.
 
 NOTE: ASP.NET core needs IIS_IUSRS to access the temp file system in SnapCenter Server on Windows.
 
@@ -334,6 +347,7 @@ a| Encrypted metadata
 * A system converted from single container keeps offset 100, so instance NN+1 must be free on both sites.
 ===================
 
+// GH issue #259, 2026-DEC-01
 // GH issue #187, 2026-NOV-20
 // SNAPCDOC-403, 2026-JUN-02
 // GH issue #243, 2026-JUN-10
